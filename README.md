@@ -123,7 +123,7 @@ wget -c https://zenodo.org/records/21297133/files/sage_po_records_nonaggregated.
 `sage_benchmark_data.tar` is all you need to train and evaluate. The exploration and map-generation tutorials additionally use the per-species range polygons — extract those into the same `data_dir`:
 
 ```bash
-tar xzf native_ranges.tar          # -> native_ranges/
+tar xzf native_ranges.tar.gz          # -> native_ranges/
 ```
 
 Then set `data_dir` in `configs/local_default.yaml` to that directory (the one now containing `targets/`, `predictors/`, `range_masks_1km/`, …).
